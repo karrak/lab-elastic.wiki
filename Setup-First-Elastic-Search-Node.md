@@ -99,3 +99,32 @@ Create following utilities to interact with elastic search cluster
 * `health` with content `curl 'localhost:9200/_cat/health?v'`
 * `shownodes` with content `curl 'localhost:9200/_cat/nodes?v'`
 * `listidx` with content `curl 'localhost:9200/_cat/indices?v'`
+
+`     [elastic@matrix-es11 bin]$ pinges`
+     `{`
+       `"status" : 200,`
+       `"name" : "Blitzkrieger",`
+       `"cluster_name" : "elasticsearch",`
+       `"version" : {`
+         `"number" : "1.5.0",`
+         `"build_hash" : "544816042d40151d3ce4ba4f95399d7860dc2e92",`
+         `"build_timestamp" : "2015-03-23T14:30:58Z",`
+         `"build_snapshot" : false,`
+         `"lucene_version" : "4.10.4"`
+       `},`
+       `"tagline" : "You Know, for Search"`
+     `}`
+    
+    `[elastic@matrix-es11 bin]$ health`
+    `epoch      timestamp cluster       status node.total node.data shards pri relo init unassign pending_tasks `
+`1427569345 00:32:25  elasticsearch yellow          1         1     10  10    0    0       10             0 `
+    
+    `[elastic@matrix-es11 bin]$ shownodes`
+    `host        ip           heap.percent ram.percent load node.role master name         `
+    `matrix-es11 192.168.1.81           11          24 0.59 d         *      Blitzkrieger `
+    
+    `[elastic@matrix-es11 bin]$ listidx`
+    `health status index          pri rep docs.count docs.deleted store.size pri.store.size `
+    `yellow open   megacorp         5   1          3            0     10.5kb         10.5kb `
+    `yellow open   .marvel-kibana   5   1          1            0      3.3kb          3.3kb `
+
