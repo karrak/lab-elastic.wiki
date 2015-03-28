@@ -55,4 +55,14 @@ Bring down network interface `ifdown eth0` and then bring it up `ifup eth0` chec
     alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_40/bin/javac 2
     alternatives --set jar /opt/jdk1.8.0_40/bin/jar
     alternatives --set javac /opt/jdk1.8.0_40/bin/javac 
-   java -version
+    java -version
+
+***
+
+## Install Elastic search
+
+    rpm --import https://packages.elasticsearch.org/GPG-KEY-elasticsearch
+    vi /etc/yum.repos.d/elasticsearch.repo
+    yum install elasticsearch
+    chkconfig --add elasticsearch
+    reboot
