@@ -44,15 +44,15 @@ Bring down network interface `ifdown eth0` and then bring it up `ifup eth0` chec
 ## Install JDK
 
     wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F;oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jdk/8u40-b25/jdk-8u40-linux-x64.tar.gz"
-   mv jdk-8u40-linux-x64.tar.gz\?AuthParam\=1427520029_7eccd72007b5a5b769051c4fa3ff25dd jdk-8u40-linux-x64.tar.gz
-   cd /opt
-   mv /root/jdk-8u40-linux-x64.tar.gz .
-   tar xvf jdk-8u40-linux-x64.tar.gz 
-   cd jdk1.8.0_40/
-   alternatives --install /usr/bin/java java /opt/jdk1.8.0_40/bin/java 2
-   alternatives --config java
-   alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_40/bin/jar 2
-   alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_40/bin/javac 2
-   alternatives --set jar /opt/jdk1.8.0_40/bin/jar
-   alternatives --set javac /opt/jdk1.8.0_40/bin/javac 
+    mv jdk-8u40-linux-x64.tar.gz\?AuthParam\=1427520029_7eccd72007b5a5b769051c4fa3ff25dd jdk-8u40-linux-x64.tar.gz
+    cd /opt
+    mv /root/jdk-8u40-linux-x64.tar.gz .
+    tar xvf jdk-8u40-linux-x64.tar.gz 
+    cd jdk1.8.0_40/
+    alternatives --install /usr/bin/java java /opt/jdk1.8.0_40/bin/java 2
+    alternatives --config java
+    alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_40/bin/jar 2
+    alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_40/bin/javac 2
+    alternatives --set jar /opt/jdk1.8.0_40/bin/jar
+    alternatives --set javac /opt/jdk1.8.0_40/bin/javac 
    java -version
