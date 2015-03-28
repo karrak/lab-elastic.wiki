@@ -79,3 +79,14 @@ Restart iptables
     service iptables restart
     netstat -tulpn | less
 
+## Setup User Profile
+
+`vi .bash_profile` and add the following at the end of the file
+
+    JAVA_HOME=/opt/jdk1.8.0_40
+    JRE_HOME=/opt/jdk1.8.0_40/jre
+    export JAVA_HOME JRE_HOME
+    ES_HOME=/usr/share/elasticsearch
+    export ES_HOME
+    PATH=$PATH:$JAVA_HOME/bin:$ES_HOME/bin
+    export PATH
