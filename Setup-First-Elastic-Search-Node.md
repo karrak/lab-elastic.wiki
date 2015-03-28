@@ -66,3 +66,15 @@ Bring down network interface `ifdown eth0` and then bring it up `ifup eth0` chec
     yum install elasticsearch
     chkconfig --add elasticsearch
     reboot
+
+## Open Firewall ports
+
+    iptables -L -n
+    vi /etc/sysconfig/iptables
+
+Add this line '-A INPUT -m state --state NEW -m tcp -p tcp --dport 9200 -j ACCEPT'
+Restart iptables    
+
+    service iptables restart
+    netstat -tulpn | less
+
