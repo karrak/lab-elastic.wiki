@@ -34,3 +34,7 @@ Content will look similar to this. Ensure ONBOOT=yes. Make a note of HWADDR you 
     ONBOOT=yes
     NM_CONTROLLED=yes
     BOOTPROTO=dhcp
+
+Assign a static IP in your DNS server. TODO: Describe how to do this in DDWRT router.
+
+Bring down network interface `ifdown eth0` and then bring it up 'ifup eth0' check status 'ifconfig -a'
