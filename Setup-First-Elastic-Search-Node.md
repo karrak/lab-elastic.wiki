@@ -90,3 +90,12 @@ Restart iptables
     export ES_HOME
     PATH=$PATH:$JAVA_HOME/bin:$ES_HOME/bin
     export PATH
+
+## Check elastic cluster installation
+
+Create following utilities to interact with elastic search cluster
+
+* `pinges` with content `curl 'http://localhost:9200/?pretty'`
+* 'health` with content `curl 'localhost:9200/_cat/health?v'`
+* `shownodes` with content `curl 'localhost:9200/_cat/nodes?v'`
+* `listidx` with content curl 'localhost:9200/_cat/indices?v'
