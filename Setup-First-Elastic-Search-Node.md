@@ -86,8 +86,8 @@ Restart iptables
     JAVA_HOME=/opt/jdk1.8.0_40
     JRE_HOME=/opt/jdk1.8.0_40/jre
     export JAVA_HOME JRE_HOME
-    ES_HOME=/usr/share/elasticsearch
-    export ES_HOME
+    # Source elastic search environment variables
+    . /etc/sysconfig/elasticsearch
     PATH=$PATH:$JAVA_HOME/bin:$ES_HOME/bin
     export PATH
 
@@ -127,4 +127,3 @@ Create following utilities to interact with elastic search cluster
     `health status index          pri rep docs.count docs.deleted store.size pri.store.size `
     `yellow open   megacorp         5   1          3            0     10.5kb         10.5kb `
     `yellow open   .marvel-kibana   5   1          1            0      3.3kb          3.3kb `
-
