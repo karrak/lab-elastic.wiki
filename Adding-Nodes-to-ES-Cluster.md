@@ -6,9 +6,9 @@ If you are cloning the virtual machine using vmware fusion, then you will note t
 
 * Create new MAC address usning vmware utilities. Keep this handy.
 
-     cd /etc/sysconfig/network-scripts/
-     mv ifcfg-eth0 ifcfg-eth1
-     vi ifcfg-eth1 
+    cd /etc/sysconfig/network-scripts/
+    mv ifcfg-eth0 ifcfg-eth1
+    vi ifcfg-eth1 
 
 * Change device name to eth1 (from eth0)
 * Replace HWADDR value with new mach address
