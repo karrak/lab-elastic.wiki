@@ -72,7 +72,11 @@ Bring down network interface `ifdown eth0` and then bring it up `ifup eth0` chec
     iptables -L -n
     vi /etc/sysconfig/iptables
 
-Add this line `-A INPUT -m state --state NEW -m tcp -p tcp --dport 9200 -j ACCEPT`
+Add following lines to open ports. Ensure to add them before default REJECT lines 
+
+    -A INPUT -m state --state NEW -m tcp -p tcp --dport 9200 -j ACCEPT
+    -A INPUT -m state --state NEW -m tcp -p tcp --dport 9300 -j ACCEPT
+    -A INPUT -m pkttype --pkt-type multicast -j ACCEPT
 
 Restart iptables    
 
